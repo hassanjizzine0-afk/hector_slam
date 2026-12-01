@@ -8,7 +8,10 @@ The whole system (driver + TF + SLAM + RViz) starts with **one launch file**.
 
 *2D map of a 30 m corridor, built with handheld RPLIDAR A1 — no odometry.*
 
-**Video:** https://github.com/user-attachments/assets/46e2dc98-79e8-42c5-923e-9e6768f43c3b
+**Video:** 
+
+https://github.com/user-attachments/assets/46e2dc98-79e8-42c5-923e-9e6768f43c3b
+
 
 ## How Hector SLAM works (and how it differs from other SLAM algorithms)
 
