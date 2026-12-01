@@ -35,7 +35,7 @@ when you return to the starting point.
 
 ## System architecture
 
-![Architecture](docs/architecture.png)
+<img width="600" height="300" alt="image" src="https://github.com/user-attachments/assets/b687b700-8c5c-4db7-9e4f-ff6179e6f63b" />
 
 | Component | Role |
 | --- | --- |
