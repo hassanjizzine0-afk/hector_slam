@@ -60,11 +60,7 @@ hector_slam/
 └
 ```
 
-my_slam/                 
-            ├── package.xml           
-            ├── CMakeLists.txt        
-            └── launch/
-                └── hector.launch
+
 
 ## Requirements
 
