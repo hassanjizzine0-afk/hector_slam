@@ -56,8 +56,7 @@ hector_slam/
 │   └── launch/
 │       ├── hector.launch   # driver + TF + SLAM + RViz in one file
 │       └── hector.rviz     # RViz config (save it once, see below)
-├── docs/
-│   └── architecture.png
+├   
 └── TF.png                  # frame diagram
 ```
 
