@@ -60,6 +60,12 @@ hector_slam/
 └
 ```
 
+my_slam/                 
+            ├── package.xml           
+            ├── CMakeLists.txt        
+            └── launch/
+                └── hector.launch
+
 ## Requirements
 
 - Ubuntu 20.04 + [ROS Noetic](http://wiki.ros.org/noetic/Installation/Ubuntu)
