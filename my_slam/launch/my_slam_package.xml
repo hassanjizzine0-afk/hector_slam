@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>my_slam</name>
+  <version>0.1.0</version>
+  <description>
+    Handheld 2D SLAM with RPLIDAR A1 and Hector SLAM (no odometry).
+    Single launch file: LiDAR driver + static TF + hector_mapping + RViz.
+  </description>
+
+  <maintainer email="hassanjizzine0@gmail.com">Hassan Jizzine</maintainer>
+  <license>MIT</license>
+
+  <buildtool_depend>catkin</buildtool_depend>
+
+  <exec_depend>rplidar_ros</exec_depend>
+  <exec_depend>hector_mapping</exec_depend>
+  <exec_depend>tf</exec_depend>
+  <exec_depend>rviz</exec_depend>
+  <exec_depend>map_server</exec_depend>
+
+  <export>
+  </export>
+</package>
